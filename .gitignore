@@ -1,1 +1,4 @@
-.env
+venv/
+catboost_info/
+.ipynb_checkpoints/
+notebooks/.ipynb_chechkpoints/
